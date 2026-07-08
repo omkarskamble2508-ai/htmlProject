@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Farm Fresh Fruits & Vegetables</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 10px;
+            background-color: #F9FBF5;
+
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 100%;
+            border: 2px solid #4CAF50;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 15px solid #4CAF50;
+        }
+
+        .logo {
+            width: 150px;
+            height: 150px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .name {
+            text-align: left;
+            font-size: 50px;
+            font-style: oblique;
+            flex: 1;
+            color: rgb(2, 67, 2);
+        }
+
+        .menu {
+            width: 700px;
+            height: 40px;
+            text-align: center;
+            line-height: 30px;
+            padding-bottom: 20px;
+            border-radius: 10px;
+            margin-right: 40px;
+        }
+
+        .menu li {
+            display: inline-block;
+            margin-left: 20px;
+
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            font-size: 30px;
+        }
+
+        .menu a:hover {
+            color: rgb(50, 143, 35);
+        }
+
+        .banner {
+            height: 450px;
+            border-bottom: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-color: #C8E6C9;
+        }
+
+        .banner picture,
+        .banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .content {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+            border-bottom: 2px solid #4CAF50;
+            background-color: #C8E6C9;
+        }
+
+        .left {
+            width: 30%;
+
+
+        }
+
+        .wel {
+            padding: 15px;
+            font-size: 28px;
+            font-weight: bold;
+            color: rgb(2, 67, 2);
+            text-align: center;
+            border: 2px solid black;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            background-color: #E8F5E9;
+        }
+
+        .small-box {
+            border: 2px solid black;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 20px;
+            line-height: 1.6;
+            background-color: #E8F5E9;
+        }
+
+        .right {
+            width: 70%;
+            border: 2px solid black;
+            min-height: 260px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: antiquewhite;
+        }
+
+        .right img,
+        .right picture,
+        .right picture img {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .footer-boxes {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            border-bottom: 2px solid black;
+        }
+
+        .footer-box {
+            width: 22%;
+            height: 200px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-color: orange;
+
+        }
+
+        .footer-box picture,
+        .footer-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .copyright {
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width:768px) {
+            .header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+                padding: 20px 15px;
+            }
+
+            .name {
+                text-align: center;
+                font-size: 38px;
+            }
+
+            .menu {
+                width: 100%;
+                height: auto;
+                margin-right: 0;
+                padding-bottom: 0;
+            }
+
+            .menu li {
+                margin: 5px 10px;
+            }
+
+            .menu a {
+                font-size: 22px;
+            }
+
+            .content {
+                flex-direction: column;
+            }
+
+            .left,
+            .right {
+                width: 100%;
+            }
+
+            .banner {
+                height: 320px;
+            }
+
+            .right img,
+            .right picture,
+            .right picture img {
+                height: 400px;
+            }
+
+            .footer-boxes {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .footer-box {
+                width: 40%;
+            }
+        }
+
+        @media(max-width:480px) {
+            .name {
+                font-size: 26px;
+            }
+
+            .menu a {
+                font-size: 18px;
+            }
+
+            .footer-box {
+                width: 100%;
+            }
+
+            .banner {
+                height: 250px;
+            }
+
+            .right img,
+            .right picture,
+            .right picture img {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="container">
+        <div class="header">
+            <div class="logo"><img src="logo1.png" alt="logo" width="150" height="150"></div>
+            <div class="name"><b>Farm Fresh Fruits & Vegetables</b></div>
+            <div class="menu">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+
+                </ul>
+            </div>
+
+
+
+
+        </div>
+
+
+
+        <div class="banner">
+            <picture>
+                <source media="(max-width: 768px)" srcset="about_banner_mobile.png">
+                <img src="about_banner_desktop.png" alt="About Us Banner">
+            </picture>
+        </div>
+
+        <div class="content">
+            <div class="left">
+                <div class="wel">About Us</div>
+                <div class="small-box">
+                    Farm Fresh Fruits & Vegetables is a trusted name in delivering farm-fresh produce directly to your
+                    doorstep. We started with a simple mission — to bring healthy, chemical-free, and naturally grown
+                    fruits and vegetables from local farms to every household.
+                </div>
+                <div class="small-box">
+                    <b>Our Mission</b><br>
+                    To promote healthy eating by providing 100% fresh, organic, and affordable fruits and vegetables
+                    sourced directly from farmers without any middlemen.
+                </div>
+            </div>
+            <div class="right">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="about_content_mobile.png">
+                    <img src="about_content_desktop.png" alt="About Us">
+                </picture>
+            </div>
+        </div>
+
+        <div class="footer-boxes">
+            <div class="footer-box">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="fresh_fruits_mobile.png">
+                    <img src="fresh_fruits_desktop.png" alt="Fresh Fruits">
+                </picture>
+            </div>
+            <div class="footer-box">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="green_veg_mobile.png">
+                    <img src="green_veg_desktop.png" alt="Green Vegetables">
+                </picture>
+            </div>
+            <div class="footer-box">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="root_veg_mobile.png">
+                    <img src="root_veg_desktop.png" alt="Root Vegetables">
+                </picture>
+            </div>
+            <div class="footer-box">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="seasonal_veg_mobile.png">
+                    <img src="seasonal_veg_desktop.png" alt="Seasonal Vegetables">
+                </picture>
+            </div>
+        </div>
+
+        <div class="copyright">
+            @ 2026 Farm Fresh Fruits & Vegetables
+        </div>
+
+
+    </div>
+
+
+
+</body>
+
+</html>
